@@ -1,0 +1,21 @@
+TICKET DE COMPRA - SUPERMERCADO EL AHORRO
+Fecha: 01/06/2025
+Hora: 14:30
+Caja: 5
+Operador: 1024
+
+--------------------------------------------------
+PRODUCTO              CANT.    PRECIO UN.    TOTAL
+--------------------------------------------------
+Leche entera 1L         2        1.20         2.40
+Yogur natural           4        0.85         3.40
+Queso manchego 200g     1        3.50         3.50
+Mantequilla 250g       1        2.10         2.10
+Huevos docena          1        3.00         3.00
+
+--------------------------------------------------
+SUBTOTAL:                            14.40
+IVA (10%):                             1.44
+TOTAL:                                15.84
+
+Gracias por su compra

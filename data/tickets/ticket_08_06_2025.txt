@@ -1,0 +1,22 @@
+TICKET DE COMPRA - SUPERMERCADO EL AHORRO
+Fecha: 08/06/2025
+Hora: 10:15
+Caja: 3
+Operador: 1031
+
+--------------------------------------------------
+PRODUCTO              CANT.    PRECIO UN.    TOTAL
+--------------------------------------------------
+Manzanas rojas kg      1.5      2.40         3.60
+Plátanos kg            1.0      1.80         1.80
+Naranjas kg            2.0      2.20         4.40
+Pollo pechuga kg       0.8      5.50         4.40
+Carne picada kg        0.5      8.00         4.00
+Salchichas pack        1        3.20         3.20
+
+--------------------------------------------------
+SUBTOTAL:                            21.40
+IVA (10%):                             2.14
+TOTAL:                                23.54
+
+Gracias por su compra
